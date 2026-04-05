@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Room Status</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div style="height: 100dvh; width: 100%; ">
+     <div class="navbar">
+    <div class="nav-left">
+      <span class="logo">HotelSys</span>
+
+      <a href="home.html">Home</a>
+      <a href="#">Reservation</a>
+      <a href="#">Billing</a>
+      <a href="#">History</a>
+      <a href="#">Bookings</a>
+      <a href="#">Contact Support</a>
+    </div>
+
+    <div class="nav-right">
+      <span id="welcomeText">Welcome</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="room-container">
+
+    <h2>Room Status</h2>
+
+    <!-- INPUT -->
+    <label>Customer ID (13 digits)</label>
+    <input type="text" id="customerId" maxlength="13" placeholder="Enter Customer ID">
+
+    <button onclick="loadRooms()">Submit</button>
+
+    <p id="errorMsg" class="error"></p>
+
+    <!-- ROOM TABLE -->
+    <table id="roomTable" class="hidden">
+      <thead>
+        <tr>
+          <th>Floor</th>
+          <th>Room No</th>
+          <th>Status</th>
+          <th>Price (₹)</th>
+        </tr>
+      </thead>
+
+      <tbody id="roomBody"></tbody>
+    </table>
+
+  </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div style="height: 100dvh; width: 100%; background-color: whitesmoke;">
+     <div class="navbar">
+    <div class="nav-left">
+      <span class="logo">HotelSys</span>
+
+      <a href="../home/index.html">Home</a>
+      <a href="../reservation/index.html">Reservation</a>
+      <a href="../billing/index.html">Billing</a>
+      <a href="../history/index.html">History</a>
+      <a href="../booking/index.html">Bookings</a>
+      <a href="../support/index.html">Contact Support</a>
+    </div>
+
+    <div class="nav-right">
+      <span id="welcomeText">Welcome</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="admin-container">
+
+    <h2>Reservations</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Room Type</th>
+          <th>Check-in</th>
+          <th>Check-out</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="reservationTable"></tbody>
+    </table>
+
+    <!-- <h2>Checked-in Users</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Room Type</th>
+        </tr>
+      </thead>
+
+      <tbody id="checkinTable"></tbody>
+    </table> -->
+
+  </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

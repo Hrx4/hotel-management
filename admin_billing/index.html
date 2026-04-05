@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Billing</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div style="height: 100dvh; width: 100%; background-color: whitesmoke;">
+     <div class="navbar">
+    <div class="nav-left">
+      <span class="logo">HotelSys</span>
+
+      <a href="../home/index.html">Home</a>
+      <a href="../reservation/index.html">Reservation</a>
+      <a href="../billing/index.html">Billing</a>
+      <a href="../history/index.html">History</a>
+      <a href="../booking/index.html">Bookings</a>
+      <a href="../support/index.html">Contact Support</a>
+    </div>
+
+    <div class="nav-right">
+      <span id="welcomeText">Welcome</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="bill-container">
+
+    <h2>Generate Invoice</h2>
+
+    <!-- USER INPUT -->
+    <label>Enter User ID</label>
+    <input type="text" id="userIdInput" placeholder="Enter User ID">
+
+    <button onclick="fetchInvoice()">Fetch Details</button>
+
+    <p id="errorMsg" class="error"></p>
+
+    <!-- INVOICE DISPLAY -->
+    <div id="invoiceBox" class="hidden">
+
+      <h3>Invoice Details</h3>
+
+      <p><strong>Reservation ID:</strong> <span id="resId"></span></p>
+      <p><strong>User Name:</strong> <span id="userName"></span></p>
+      <p><strong>Room Type:</strong> <span id="roomType"></span></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Description</th>
+            <th>Amount (₹)</th>
+          </tr>
+        </thead>
+        <tbody id="invoiceTable"></tbody>
+      </table>
+
+      <h3>Total: ₹ <span id="totalAmount"></span></h3>
+
+      <button onclick="generateInvoice()">Generate Invoice</button>
+
+      <p id="successMsg" class="success"></p>
+
+    </div>
+
+  </div>
+  </div>
+
+  <script src="admin-billing.js"></script>
+</body>
+</html>

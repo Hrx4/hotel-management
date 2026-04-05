@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Customer Login</h2>
+
+    <form id="loginForm">
+
+      <label>User ID</label>
+      <input type="text" id="userId" minlength="5" maxlength="20" required>
+
+      <label>Password</label>
+      <input type="password" id="password" maxlength="30" required>
+
+      <p id="errorMsg" class="error"></p>
+
+      <div class="buttons">
+        <button type="submit">Login</button>
+      </div>
+
+    </form>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

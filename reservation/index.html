@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservation</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- NAVBAR (reuse from home) -->
+  <div style="height: 100dvh; width: 100%; background-color: whitesmoke;">
+     <div class="navbar">
+    <div class="nav-left">
+      <span class="logo">HotelSys</span>
+
+      <a href="../home/index.html">Home</a>
+      <a href="../reservation/index.html">Reservation</a>
+      <a href="../billing/index.html">Billing</a>
+      <a href="../history/index.html">History</a>
+      <a href="../booking/index.html">Bookings</a>
+      <a href="../support/index.html">Contact Support</a>
+    </div>
+
+    <div class="nav-right">
+      <span id="welcomeText">Welcome</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- RESERVATION FORM -->
+  <div class="form-container">
+
+    <h2>New Reservation</h2>
+
+    <form id="reservationForm">
+
+      <label>Check-in Date</label>
+      <input type="date" id="checkin" required>
+
+      <label>Check-out Date</label>
+      <input type="date" id="checkout" required>
+
+      <label>Room Preference</label>
+      <select id="roomType">
+        <option value="Single">Single</option>
+        <option value="Double">Double</option>
+        <option value="Deluxe">Deluxe</option>
+      </select>
+
+      <h3>Personal Information</h3>
+
+      <label>Name</label>
+      <input type="text" id="name" required>
+
+      <label>Contact</label>
+      <input type="text" id="contact" placeholder="10 digit number" required>
+
+      <p id="errorMsg" class="error"></p>
+
+      <button type="submit">Book Now</button>
+
+    </form>
+
+    <!-- SUCCESS -->
+    <div id="successBox" class="hidden">
+      <h3 class="success">Reservation Successful</h3>
+      <p><strong>Booking ID:</strong> <span id="bookingId"></span></p>
+    </div>
+
+  </div>
+ </div>
+
+  <script src="reservation.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - User History</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div style="height: 100dvh; width: 100%; background-color: whitesmoke;">
+     <div class="navbar">
+    <div class="nav-left">
+      <span class="logo">HotelSys</span>
+
+      <a href="../home/index.html">Home</a>
+      <a href="../reservation/index.html">Reservation</a>
+      <a href="../billing/index.html">Billing</a>
+      <a href="../history/index.html">History</a>
+      <a href="../booking/index.html">Bookings</a>
+      <a href="../support/index.html">Contact Support</a>
+    </div>
+
+    <div class="nav-right">
+      <span id="welcomeText">Welcome</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="history-container">
+
+    <h2>User Booking History</h2>
+
+    <!-- USER INPUT -->
+    <label>Enter User ID</label>
+    <input type="text" id="userIdInput" placeholder="Enter User ID">
+
+    <button onclick="fetchHistory()">Search</button>
+
+    <p id="errorMsg" class="error"></p>
+
+    <!-- TABLE -->
+    <table id="historySection" class="hidden">
+      <thead>
+        <tr>
+          <th>Reservation ID</th>
+          <th>Check-in</th>
+          <th>Check-out</th>
+          <th>Room No</th>
+          <th>Bill Amount (₹)</th>
+          <th>Booking Date</th>
+        </tr>
+      </thead>
+
+      <tbody id="historyTable"></tbody>
+    </table>
+
+  </div>
+  </div>
+  
+
+  <script src="admin-history.js"></script>
+</body>
+</html>

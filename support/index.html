@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Support</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div style="height: 100dvh; width: 100%; background-color: whitesmoke;">
+     <div class="navbar">
+    <div class="nav-left">
+      <span class="logo">HotelSys</span>
+
+      <a href="../home/index.html">Home</a>
+      <a href="../reservation/index.html">Reservation</a>
+      <a href="../billing/index.html">Billing</a>
+      <a href="../history/index.html">History</a>
+      <a href="../booking/index.html">Bookings</a>
+      <a href="../support/index.html">Contact Support</a>
+    </div>
+
+    <div class="nav-right">
+      <span id="welcomeText">Welcome</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- SUPPORT CONTENT -->
+  <div class="support-container">
+
+    <h2>Customer Support</h2>
+
+    <!-- CONTACT DETAILS -->
+    <div class="contact-box">
+      <h3>Contact Details</h3>
+      <p><strong>Phone:</strong> +91 9876543210</p>
+      <p><strong>Email:</strong> support@hotelsys.com</p>
+      <p><strong>Address:</strong> Bangalore, India</p>
+    </div>
+
+    <!-- FEEDBACK FORM -->
+    <div class="feedback-box">
+      <h3>Feedback / Complaint</h3>
+
+      <label>Your Name</label>
+      <input type="text" id="name">
+
+      <label>Your Feedback</label>
+      <textarea id="feedback" placeholder="Write your feedback..."></textarea>
+
+      <button onclick="submitFeedback()">Submit</button>
+
+      <p id="successMsg" class="success"></p>
+    </div>
+
+  </div>
+  </div>
+
+  <script src="support.js"></script>
+</body>
+</html>

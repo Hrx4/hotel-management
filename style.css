@@ -1,0 +1,446 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  /* padding-top: 20px; */
+  justify-content: center;
+}
+
+.container {
+  width: 420px;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+h3 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #444;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+textarea {
+  resize: none;
+  height: 60px;
+}
+
+.mobile-group {
+  display: flex;
+  gap: 10px;
+}
+
+.mobile-group select {
+  width: 30%;
+}
+
+.mobile-group input {
+  width: 70%;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+button[type="submit"] {
+  background: #667eea;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #5a67d8;
+}
+
+button[type="reset"] {
+  background: #e2e8f0;
+}
+
+button[type="reset"]:hover {
+  background: #cbd5e0;
+}
+
+.success {
+  color: #2f855a;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#successScreen {
+  text-align: center;
+  padding: 20px;
+}
+
+#userId {
+  font-weight: bold;
+  color: #333;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 30px 80px;
+  color: black;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.navbar a:hover {
+  color: #1591da;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-right button {
+  padding: 6px 12px;
+  background: #e53e3e;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nav-right button:hover {
+  background: #c53030;
+}
+
+/* HOME CONTENT */
+.home-container {
+  padding: 30px;
+  background-color: whitesmoke;
+  height: 100%;
+}
+
+.form-container {
+  width: 420px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.form-container label {
+  display: block;
+  margin-top: 12px;
+}
+
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.form-container button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #667eea;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #5a67d8;
+}
+.admin-container {
+  padding: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #2d3748;
+  color: white;
+}
+
+select {
+  padding: 5px;
+}
+
+.action-btn {
+  padding: 5px 10px;
+  background: #38a169;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.bill-container {
+  width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.bill-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.bill-container table {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.bill-container button {
+  width: 100%;
+  padding: 10px;
+  background: #38a169;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.bill-container button:hover {
+  background: #2f855a;
+}
+.bill-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.bill-container button {
+  margin-bottom: 10px;
+}
+.history-container {
+  padding: 30px;
+}
+
+.history-container h2 {
+  margin-bottom: 15px;
+}
+
+.history-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.history-container th,
+.history-container td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.history-container th {
+  background: #4a5568;
+  color: white;
+}
+
+#noData {
+  text-align: center;
+  margin-top: 20px;
+  color: #777;
+}
+
+.history-container input {
+  width: 300px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.history-container button {
+  margin-bottom: 15px;
+}
+
+.room-container {
+  padding: 30px;
+}
+
+.room-container input {
+  width: 300px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.room-container table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+  background: white;
+}
+
+.room-container th,
+.room-container td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.room-container th {
+  background: #2d3748;
+  color: white;
+}
+
+/* STATUS COLORS */
+.vacant {
+  color: green;
+  font-weight: bold;
+}
+
+.booked {
+  color: red;
+  font-weight: bold;
+}
+
+.support-container {
+  padding: 30px;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-box,
+.feedback-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.feedback-box textarea {
+  width: 100%;
+  height: 80px;
+  margin-top: 5px;
+  padding: 8px;
+}
+
+.feedback-box input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.feedback-box button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: #3182ce;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.feedback-box button:hover {
+  background: #2b6cb0;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Registration</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Customer Registration</h2>
+
+    <form id="registrationForm">
+
+      <h3>Personal Information</h3>
+
+      <label>Customer Name</label>
+      <input type="text" id="name" maxlength="50" required>
+
+      <label>Email</label>
+      <input type="email" id="email" required>
+
+      <label>Mobile Number</label>
+      <div class="mobile-group">
+        <select id="countryCode">
+          <option value="+91">+91</option>
+          <option value="+1">+1</option>
+          <option value="+44">+44</option>
+        </select>
+        <input type="text" id="mobile" maxlength="10" placeholder="10 digit number" required>
+      </div>
+
+      <label>Address</label>
+      <textarea id="address" required></textarea>
+
+      <h3>Username & Password</h3>
+
+      <label>Customer ID</label>
+      <input type="text" id="customerId" minlength="5" maxlength="20" required>
+
+      <label>Password</label>
+      <input type="password" id="password" maxlength="30" required>
+
+      <label>Confirm Password</label>
+      <input type="password" id="confirmPassword" maxlength="30" required>
+
+      <div class="buttons">
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+      </div>
+
+    </form>
+
+    <!-- Acknowledgment Screen -->
+    <div id="successScreen" class="hidden">
+      <h3 class="success">Consumer Registration successful.</h3>
+      <p><strong>User ID:</strong> <span id="userId"></span></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

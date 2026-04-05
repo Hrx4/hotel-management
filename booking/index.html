@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Bookings</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div style="height: 100dvh; width: 100%; background-color: whitesmoke;">
+     <div class="navbar">
+    <div class="nav-left">
+      <span class="logo">HotelSys</span>
+
+      <a href="../home/index.html">Home</a>
+      <a href="../reservation/index.html">Reservation</a>
+      <a href="../billing/index.html">Billing</a>
+      <a href="../history/index.html">History</a>
+      <a href="../booking/index.html">Bookings</a>
+      <a href="../support/index.html">Contact Support</a>
+    </div>
+
+    <div class="nav-right">
+      <span id="welcomeText">Welcome</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- BOOKINGS TABLE -->
+  <div class="history-container">
+    <h2>Upcoming Bookings</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Reservation ID</th>
+          <th>Check-in</th>
+          <th>Check-out</th>
+          <th>Room No</th>
+        </tr>
+      </thead>
+
+      <tbody id="bookingTable"></tbody>
+    </table>
+
+    <p id="noData" class="hidden">No upcoming bookings.</p>
+
+  </div>
+  </div>
+
+  <script src="bookings.js"></script>
+</body>
+</html>
